@@ -1,0 +1,17 @@
+{
+  "name": "Meda Cali",
+  "short_name": "Meda Cali",
+  "description": "Obrador Profesional y Maestro Panadero",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF6EC",
+  "theme_color": "#C9962A",
+  "icons": [
+    {
+      "src": "/logo-medacali.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
