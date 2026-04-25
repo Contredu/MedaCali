@@ -147,8 +147,8 @@ export const BUSINESS_INFO = {
   description:
     "Panadería artesanal colombiana con las mejores recetas tradicionales. Productos frescos y congelados para disfrutar en casa o en tu negocio.",
   phone: "+34 600 000 000",
-  email: "hola@medacali.com",
-  address: "Dirección a confirmar, Madrid",
+  email: "medacali@gmail.com",
+  address: "Calle Alpujarras 36, 28915 Leganes-Madrid",
   whatsappLink: "https://wa.me/34600000000?text=Hola%20Meda%20Cali%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido",
   catalogLink: "/catalogo",
   b2bLink: "/venta-mayorista",

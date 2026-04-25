@@ -61,7 +61,7 @@ export default function Navbar() {
                   src="/logo-medacali.png"
                   alt="Meda Cali Logo"
                   fill
-                  className="object-contain"
+                  className="object-cover rounded-full border-2 border-brand-gold/50"
                   priority
                   sizes="(max-width:1024px) 48px, 56px"
                 />
@@ -146,7 +146,7 @@ export default function Navbar() {
                 WhatsApp
               </a>
               {/* Cart icon — future ecommerce */}
-              <button
+              {/* <button
                 aria-label="Carrito de compras"
                 className="relative p-2 text-brand-dark hover:text-brand-gold transition-colors rounded-lg hover:bg-brand-cream"
               >
@@ -154,7 +154,7 @@ export default function Navbar() {
                 <span className="absolute top-1 right-1 w-4 h-4 bg-brand-gold text-white text-[9px] font-bold rounded-full flex items-center justify-center">
                   0
                 </span>
-              </button>
+              </button> */}
             </div>
 
             {/* ── Mobile Hamburger ── */}

@@ -128,14 +128,14 @@ export default function Hero() {
                     src="/logo-medacali.png"
                     alt="Meda Cali - Obrador Profesional y Maestro Panadero"
                     fill
-                    className="object-contain drop-shadow-2xl"
+                    className="object-cover rounded-4xl drop-shadow-2xl"
                     sizes="(max-width: 1280px) 224px, 256px"
                   />
                 </div>
               </div>
             </div>
             {/* Floating badge */}
-            <div className="absolute -bottom-4 left-8 bg-white rounded-2xl shadow-lg px-4 py-3 flex items-center gap-3 animate-fade-in-up delay-400">
+            <div className="absolute -bottom-4 left-8 bg-white rounded-2xl shadow-lg shadow-brand-gold/50 px-4 py-3 flex items-center gap-3 animate-fade-in-up delay-400">
               <div className="w-10 h-10 bg-brand-gold/15 rounded-xl flex items-center justify-center">
                 <ChefHat size={20} className="text-brand-gold" />
               </div>

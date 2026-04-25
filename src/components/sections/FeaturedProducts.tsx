@@ -54,7 +54,7 @@ function ProductCard({ product }: { product: Product }) {
             </span>
             <span className="text-brand-brown/60 text-xs ml-1">/ {product.priceUnit}</span>
           </div>
-          <a
+          {/* <a
             href={`https://wa.me/34600000000?text=${whatsappMsg}`}
             target="_blank"
             rel="noopener noreferrer"
@@ -64,7 +64,7 @@ function ProductCard({ product }: { product: Product }) {
           >
             <ShoppingCart size={14} />
             Añadir
-          </a>
+          </a> */}
         </div>
       </div>
     </article>

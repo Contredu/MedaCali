@@ -30,7 +30,7 @@ export default function Footer() {
                   src="/logo-medacali.png"
                   alt="Logo Meda Cali"
                   fill
-                  className="object-contain"
+                  className="object-cover rounded-full border-2 border-brand-gold/50"
                   sizes="56px"
                 />
               </div>
@@ -111,7 +111,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://maps.google.com"
+                  href="https://maps.app.goo.gl/bYAhQdbdv1tjjMTw9"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-brand-gold text-sm font-semibold hover:text-brand-gold-light transition-colors"
@@ -160,7 +160,7 @@ export default function Footer() {
                 <Clock size={16} className="mt-0.5 flex-shrink-0 text-brand-gold" />
                 <div>
                   <p className="font-semibold text-white/80">Domingos y festivos</p>
-                  <p>9:00 – 14:00</p>
+                  <p>Cerrados.</p>
                 </div>
               </li>
             </ul>
